@@ -1,11 +1,12 @@
-# Kids Math Game 🎮
+# እንጀራ በ ወጥ/ Enjera with Wet  🎮
 
-A fun **math game for kids** made in Android Studio.  
-Levels include addition, subtraction, multiplication, division, and mixed 3-number operations.  
-Features include timers, shake animations, error sound, and persistent best score.
+A fast-paced, multiplayer card game where players draw a target card from a closed deck 
+and race against the clock to collect every possible combination from the open deck that 
+sums to the target value.
 
 ---
-<a href="https://appetize.io/app/b_c44zbjep2z3cg4jfj23b6zsspm">Play Online</a>
+<a href="https://appetize.io/app/b_5tn6m23o7er6ey5lry3mukna6u">Play Enjera be wet Android App</a>
+<a href="https://seifeakalu.github.io/enjera-be-wet/">Play enjera be wet web </a>
 
 ## 🎬 Screenshots
 
