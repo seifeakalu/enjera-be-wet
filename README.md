@@ -12,10 +12,11 @@ sums to the target value.
 ## 🎬 Screenshots
 
 <p align="center">
-  <img src="images/web_home_page.PNG" alt="Level 1" width="250" height="450"/>
-  <img src="images/web_game.PNG" alt="Level 3" width="250" height="450"/>
-  <img src="images/mobile_home_page.PNG" alt="Level 4" width="250" height="450"/>
-  <img src="images/mobile_game.PNG" alt="Level 6" width="250" height="450"/>
+  <img src="images/web_home_page.PNG" alt="Level 1" width="500" />
+  <img src="images/web_game.PNG" alt="Level 3" width="500" />
+  </br></br>
+  <img src="images/mobile_home_page.PNG" alt="Level 4" width="250" />
+  <img src="images/mobile_game.PNG" alt="Level 6" width="250" />
 </p>
 
 ---
