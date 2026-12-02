@@ -6,6 +6,7 @@ sums to the target value.
 
 ---
 <a href="https://appetize.io/app/b_5tn6m23o7er6ey5lry3mukna6u">Play Enjera be wet Android App</a>
+</br>
 <a href="https://seifeakalu.github.io/enjera-be-wet/">Play enjera be wet web </a>
 
 ## 🎬 Screenshots
