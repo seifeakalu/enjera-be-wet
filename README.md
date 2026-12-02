@@ -2,7 +2,7 @@
 
 A fast-paced, multiplayer card game where players draw a target card from a closed deck 
 and race against the clock to collect every possible combination from the open deck that 
-sums to the target value.
+sums to the target value game for android and web fully responsive.
 
 ---
 <a href="https://appetize.io/app/b_5tn6m23o7er6ey5lry3mukna6u">Play Enjera be wet Android App</a>
