@@ -23,18 +23,12 @@ sums to the target value.
 
 ## ⚡ Features
 
-- Addition, subtraction, multiplication, division
-- Decimal/floating-point answers for all levels
-- Shake animation & error sound for wrong answers
-- Countdown timer for each question
-- Best score stored in SQLite DB
-- Styled buttons, EditText, and background image
+- 🎯 Multi-Combination Target Matching
+- ⏱️ 10-Second Countdown Timer
+-  👥 Configurable Multiplayer Experience
+- ✅ Strict Selection Validation
+- 📱 Fully Responsive & Fair-Play Design
 
 ---
 
-## 🛠 How to Run
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/username/AndroidKidsGameWithLittleHelpOfChatGPT.git
